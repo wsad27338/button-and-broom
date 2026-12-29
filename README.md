@@ -1,5 +1,11 @@
 # Button & Broom — Curling
 
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/wsad27338/button-and-broom/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/wsad27338/button-and-broom/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+
+Entered in [Make the best curling game](https://make.fun/bounty/best-curling-game-20261228-2125) on make.fun.
+
 An original, complete curling game in a single static file. Open
 `game/index.html` in a desktop browser and play — no build step, no network
 requests, no external assets. Everything (ice, stones, sound) is drawn and
